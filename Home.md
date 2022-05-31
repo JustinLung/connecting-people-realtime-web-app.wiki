@@ -1,4 +1,4 @@
-✨Welcome to the connecting-people-realtime-web-app wiki!
+✨ Welkom bij de connecting-people-realtime-web-app wiki!
 
 🧭 Navigeer door deze wiki heen.
 - [👀 Analyse](https://github.com/JustinLung/connecting-people-realtime-web-app/wiki/%F0%9F%91%80-Analyse)
