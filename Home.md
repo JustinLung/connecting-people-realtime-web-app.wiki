@@ -5,8 +5,8 @@
 - [🎨 Ontwerp](https://github.com/JustinLung/connecting-people-realtime-web-app/wiki/%F0%9F%8E%A8-Ontwerp)
 - [🔨 Bouwen](https://github.com/JustinLung/connecting-people-realtime-web-app/wiki/%F0%9F%94%A8-Bouwen)
 - [✨ Testen](https://github.com/JustinLung/connecting-people-realtime-web-app/wiki/%E2%9C%A8-Testen)
-- [💻 Code conventies](https://github.com/connecting-people-realtime-web-app/wiki/%F0%9F%92%BB-Code-conventies)
+- [💻 Code conventies](https://github.com/JustinLung/connecting-people-realtime-web-app/wiki/%F0%9F%92%BB-Code-conventies)
 
 🧭 Navigeer door deze repository heen.
-- [💻 Code](https://github.com/DaanKorver/JustinLung/connecting-people-realtime-web-app)
-- [📗 Issues](https://github.com/DaanKorver/JustinLung/connecting-people-realtime-web-app/issues)
+- [💻 Code](https://github.com/JustinLung/connecting-people-realtime-web-app/issues)
+- [📗 Issues](https://github.com/JustinLung/connecting-people-realtime-web-app/issues)
