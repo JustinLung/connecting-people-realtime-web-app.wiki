@@ -5,6 +5,9 @@
 ### ⌛️ UI Stack
 
 ## 🫂 Iconen 
+Verder heeft Daphne een aantal iconen gemaakt met behulp van Adobe Illustrator. 
+
+<img src="https://github.com/JustinLung/connecting-people-realtime-web-app/blob/main/docs/icons.png?raw=true" alt="Icons" width="600">
 
 ## 🤖 Prototype
 Na het schetsen, hebben wij een prototype gemaakt met behulp van [Figma](http://figma.com/). Hieronder is het prototype te zien.
