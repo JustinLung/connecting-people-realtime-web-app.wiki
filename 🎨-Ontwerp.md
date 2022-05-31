@@ -7,5 +7,8 @@
 ## 🫂 Iconen 
 
 ## 🤖 Prototype
+Na het schetsen, hebben wij een prototype gemaakt met behulp van [Figma](http://figma.com/).
+
+[Prototype](https://www.figma.com/file/7wnKk7QiPVyfJHN83a0e12/Scrollbook-Realtime-Chat?node-id=0%3A1)
 
 Na de ontwerpfase, zijn wij verder gegaan naar de [🔨 bouwfase](https://github.com/JustinLung/connecting-people-realtime-web-app/wiki/%F0%9F%94%A8-Bouwen).
