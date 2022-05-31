@@ -7,7 +7,9 @@
 ## 🫂 Iconen 
 
 ## 🤖 Prototype
-Na het schetsen, hebben wij een prototype gemaakt met behulp van [Figma](http://figma.com/).
+Na het schetsen, hebben wij een prototype gemaakt met behulp van [Figma](http://figma.com/). Hieronder is het prototype te zien.
+
+<img src="https://github.com/JustinLung/connecting-people-realtime-web-app/blob/main/docs/prototype-image.png?raw=true" alt="Figma Prototype" width="600">
 
 [Prototype](https://www.figma.com/file/7wnKk7QiPVyfJHN83a0e12/Scrollbook-Realtime-Chat?node-id=0%3A1)
 
