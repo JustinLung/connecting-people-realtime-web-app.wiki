@@ -9,8 +9,6 @@ Met behulp van pen en papier, hebben wij als team een aantal schetsen gemaakt. H
 ### 🥳 Schets Daphe
 <img src="https://github.com/JustinLung/connecting-people-realtime-web-app/blob/main/docs/video-call-sketch.jpg?raw=true" alt="Sketch Videocall" width="600">
 
-![Schermafbeelding 2022-06-01 115211](https://user-images.githubusercontent.com/69635977/171377960-0c0166d1-2caa-4801-af3d-10384d623d73.png)
-
 ### ⌛️ UI Stack
 <img src="https://github.com/JustinLung/connecting-people-realtime-web-app/blob/main/docs/ui-stack-schetsen.jpg?raw=true" alt="UI Stack Sketch" width="600">
 
