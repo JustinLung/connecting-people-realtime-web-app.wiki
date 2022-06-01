@@ -10,14 +10,13 @@ Met behulp van pen en papier, hebben wij als team een aantal schetsen gemaakt. H
 <img src="https://github.com/JustinLung/connecting-people-realtime-web-app/blob/main/docs/video-call-sketch.jpg?raw=true" alt="Sketch Videocall" width="600">
 
 ### ⌛️ UI Stack
-<img src="https://user-images.githubusercontent.com/69635977/171378581-ea583ff5-ba4e-46c1-a983-53519873a257.png" alt="UI Stack Sketch" width="600">
 
 ## 🫂 Iconen 
 Verder heeft Daphne een aantal iconen gemaakt met behulp van Adobe Illustrator. 
 
 <img src="https://github.com/JustinLung/connecting-people-realtime-web-app/blob/main/docs/icons.png?raw=true" alt="Icons" width="600">
 
-<img src="https://user-images.githubusercontent.com/69635977/171377960-0c0166d1-2caa-4801-af3d-10384d623d73.png" alt="Icons" width="600">
+<img src="https://user-images.githubusercontent.com/69635977/171378581-ea583ff5-ba4e-46c1-a983-53519873a257.png" alt="UI Stack Sketch" width="600">
 
 ## 🤖 Prototype
 Na het schetsen, hebben wij een prototype gemaakt met behulp van [Figma](http://figma.com/). Hieronder is het prototype te zien.
