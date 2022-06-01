@@ -16,6 +16,7 @@ Met behulp van pen en papier, hebben wij als team een aantal schetsen gemaakt. H
 Verder heeft Daphne een aantal iconen gemaakt met behulp van Adobe Illustrator. 
 
 <img src="https://github.com/JustinLung/connecting-people-realtime-web-app/blob/main/docs/icons.png?raw=true" alt="Icons" width="600">
+<img src="https://user-images.githubusercontent.com/69635977/171377960-0c0166d1-2caa-4801-af3d-10384d623d73.png" alt="Icons" width="600">
 
 ## 🤖 Prototype
 Na het schetsen, hebben wij een prototype gemaakt met behulp van [Figma](http://figma.com/). Hieronder is het prototype te zien.
