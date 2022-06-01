@@ -10,3 +10,4 @@
 🧭 Navigeer door deze repository heen.
 - [💻 Code](https://github.com/JustinLung/connecting-people-realtime-web-app/issues)
 - [📗 Issues](https://github.com/JustinLung/connecting-people-realtime-web-app/issues)
+- [📂 Projects](https://github.com/JustinLung/connecting-people-realtime-web-app/projects/1)
