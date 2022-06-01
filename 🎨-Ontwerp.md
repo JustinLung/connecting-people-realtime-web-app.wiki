@@ -4,7 +4,11 @@
 ### 🤪 Schets Justin
 <img src="https://github.com/JustinLung/connecting-people-realtime-web-app/blob/main/docs/text-channel.jpg?raw=true" alt="Text Channel Sketch" width="600">
 
+### 🥳 Schets Daphe
+<img src="https://github.com/JustinLung/connecting-people-realtime-web-app/blob/main/docs/video-call-sketch.jpg?raw=true" alt="Sketch Videocall" width="600">
+
 ### ⌛️ UI Stack
+<img src="https://github.com/JustinLung/connecting-people-realtime-web-app/blob/main/docs/ui-stack-schetsen.jpg?raw=true" alt="UI Stack Sketch" width="600">
 
 ## 🫂 Iconen 
 Verder heeft Daphne een aantal iconen gemaakt met behulp van Adobe Illustrator. 
