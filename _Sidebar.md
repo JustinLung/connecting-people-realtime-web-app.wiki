@@ -8,3 +8,4 @@
 ## 🚀 Repository
 - [💻 Code](https://github.com/JustinLung/connecting-people-realtime-web-app)  
 - [📗 Issues](https://github.com/JustinLung/connecting-people-realtime-web-app/issues)  
+- [📂 Projects](https://github.com/JustinLung/connecting-people-realtime-web-app/projects/1)
