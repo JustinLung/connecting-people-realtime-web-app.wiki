@@ -1,7 +1,7 @@
 **Tijdens de ontwerpfase, hebben wij als team een aantal schetsen gemaakt met behulp van pen en papier. Vervolgens hebben wij een aantal van deze schetsen in de vorm van een prototype gemaakt met behulp van [Figma](http://figma.com/). Hieronder worden een aantal van deze schetsen en prototypes weergegeven.**
 
 ## ✍️ Schetsen 
-### 🤪 Text Justin
+### 🤪 Schets Justin
 <img src="https://github.com/JustinLung/connecting-people-realtime-web-app/blob/main/docs/text-channel.jpg?raw=true" alt="Text Channel Sketch" width="600">
 
 ### ⌛️ UI Stack
