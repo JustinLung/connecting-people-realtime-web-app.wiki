@@ -3,4 +3,4 @@ Tijdens de bouwfase, hebben wij met behulp van [NodeJS](https://nodejs.dev/), [S
 ## 🔌 Socket.IO
 Met behulp van Socket.io, hebben wij een een lijst met chat rooms ontwikkelt waarbij gebruikers in de chatroom met elkaar kunnen praten over verschillende boeken.
 
-na de bouwfase, zijn wij verder gegaan naar de [✨ Testefase](https://github.com/JustinLung/connecting-people-realtime-web-app/wiki/%E2%9C%A8-Testen)
+na de bouwfase, zijn wij verder gegaan naar de [✨ Testfase](https://github.com/JustinLung/connecting-people-realtime-web-app/wiki/%E2%9C%A8-Testen)
