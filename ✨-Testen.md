@@ -16,13 +16,13 @@ We hebben de cache-control methode gebruikt, zodat er niet elke keer een request
 
 Na het testen hebben wij de applicatie via [Heroku](https://dashboard.heroku.com/) gedeployed, zodat deze live staat op het internet. Hierdoor kunnen mensen praten over verschillende boeken.
 
-## Accessibility
+## 📓 Accessibility
 De witte tekst op de paarse achtergrond heeft een slecht contrast en de gebruikers lijst bevat geen li-elementen.
 
-### Lighthouse
+### 🔦 Lighthouse
 ![Schermafbeelding 2022-06-08 185707](https://user-images.githubusercontent.com/69635977/172674022-80437954-5f1f-4128-8570-2092e79c48f7.png)
 
-### Contrast Analyser
+### 🔍 Contrast Analyser
 ![Schermafbeelding 2022-06-08 190900](https://user-images.githubusercontent.com/69635977/172676225-253821c5-b16a-4390-9704-c6e82f96bedb.png)
 
 
