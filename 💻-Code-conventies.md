@@ -21,3 +21,5 @@ Als team, hebben wij een aantal code conventies opgesteld voor het schrijven van
 - Hoisting.
 - Modules.
 - Single Responsibility Principle.
+- Gebruik const als er een variable is die niet wordt veranderd.
+- Gebruik alleen let waar nodig.
