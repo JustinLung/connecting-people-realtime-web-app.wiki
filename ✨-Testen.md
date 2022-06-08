@@ -15,3 +15,8 @@ Verder hebben we met behulp van de [🚄 express compression](http://expressjs.c
 We hebben de cache-control methode gebruikt, zodat er niet elke keer een request gedaan wordt naar de server en hierdoor maar om de 5 minuten een request wordt gedaan. 
 
 Na het testen hebben wij de applicatie via [Heroku](https://dashboard.heroku.com/) gedeployed, zodat deze live staat op het internet. Hierdoor kunnen mensen praten over verschillende boeken.
+
+## Accessibility
+De accessibility is 92. De witte tekst op de paarse achtergrond heeft een slecht contrast en de gebruikers lijst bevat geen li elementen.
+![Schermafbeelding 2022-06-08 185707](https://user-images.githubusercontent.com/69635977/172674022-80437954-5f1f-4128-8570-2092e79c48f7.png)
+
